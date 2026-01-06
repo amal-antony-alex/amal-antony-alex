@@ -1,4 +1,4 @@
-# 💫 About Me:
+# About Me:
 🎯 I’m currently working on<br>Developing secure and practical software projects with emphasis on cybersecurity and real-world utility<br><br>👥 I’m looking to collaborate on<br>Open source initiatives focused on secure application development, cryptography tools, network security solutions, and machine learning-assisted automation.<br><br>🤝 I’m looking for help with<br>Expanding project scope through community feedback, security-focused code reviews, and opportunities to integrate DevSecOps practices.<br><br>🌱 I’m currently learning<br>Advanced cybersecurity practices, secure system design, applied machine learning techniques, and scalable software architecture.<br><br>💬 Ask me about<br>Secure software engineering, cryptographic implementations, cyber defense fundamentals, and building portfolio-ready GitHub projects that demonstrate practical skills. <br><br>⚡ Fun fact<br>My repositories showcase a mix of software security and networking projects, demonstrating both theoretical understanding and applied technical skills aligned with industry standards.
 
 
