@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="860" height="302" viewBox="0 0 860 302" font-family="Segoe UI, Arial, sans-serif">
-<defs><linearGradient id="night" x2="1" y2=".35"><stop stop-color="#110510"/><stop offset=".34" stop-color="#08040d"/><stop offset=".72" stop-color="#100721"/><stop offset="1" stop-color="#150412"/></linearGradient></defs><rect x="0" y="0" width="860" height="302" rx="10" fill="url(#night)" opacity="1"/>
+<defs><linearGradient id="night" x2="1" y2=".35"><stop stop-color="#101937"/><stop offset=".34" stop-color="#070c1e"/><stop offset=".72" stop-color="#141332"/><stop offset="1" stop-color="#210f27"/></linearGradient></defs><rect x="0" y="0" width="860" height="302" rx="10" fill="url(#night)" opacity="1"/>
 <style>
 .pop{transform-box:fill-box;transform-origin:center;animation:pop 13s ease-out infinite backwards}
 @keyframes pop{0.00%{opacity:0;transform:scale(.2)}2.08%{opacity:1;transform:scale(1.18)}3.46%{opacity:1;transform:scale(1)}86.92%{opacity:1;transform:scale(1)}89.62%{opacity:0;transform:scale(.2)}100.00%{opacity:0;transform:scale(.2)}}
@@ -8,34 +8,34 @@
 .draw{transform-box:fill-box;transform-origin:center;animation:draw 13s linear infinite backwards}
 @keyframes draw{0.00%{stroke-dashoffset:180}16.15%{stroke-dashoffset:0}86.92%{stroke-dashoffset:0}89.62%{stroke-dashoffset:180}100.00%{stroke-dashoffset:180}}
 @media(prefers-reduced-motion:reduce){g{animation:none!important}}</style>
-<g class="pop" style="animation-delay:0ms"><rect x="30" y="27" width="13" height="13" rx="0" fill="#ff3048" opacity="1"/></g>
-<g class="fade" style="animation-delay:80ms"><text x="52" y="40" font-size="17" fill="#ffffff" text-anchor="start" font-weight="700">about</text></g>
-<g class="fade" style="animation-delay:200ms"><text x="116" y="40" font-size="14" fill="#f1e6fa" text-anchor="start" font-weight="500">git log --graph</text></g>
-<g class="draw" style="animation-delay:360ms"><path d="M36 84 V264" fill="none" stroke="#ff58ae" stroke-width="2" stroke-dasharray="180" pathLength="180"/></g>
-<g class="draw" style="animation-delay:360ms"><path d="M36 84 L52 120 V156 L36 192" fill="none" stroke="#ff58ae" stroke-width="2" stroke-dasharray="180" pathLength="180"/></g>
-<g class="pop" style="animation-delay:360ms"><rect x="31" y="79" width="10" height="10" rx="0" fill="#ff58ae" opacity="1"/></g>
-<g class="fade" style="animation-delay:440ms"><text x="70" y="89" font-size="15" fill="#ff90c9" text-anchor="start" font-weight="500">build</text></g>
-<g class="fade" style="animation-delay:520ms"><text x="263" y="89" font-size="16" fill="#ffffff" text-anchor="start" font-weight="500">I build tools for security analysts.</text></g>
-<g class="fade" style="animation-delay:560ms"><text x="830" y="89" font-size="14" fill="#f1e6fa" text-anchor="end" font-weight="500">AEGIS-SOC-X</text></g>
-<g class="fade" style="animation-delay:460ms"><text x="137" y="89" font-size="16" fill="#f1e6fa" text-anchor="start" font-weight="500">(HEAD -&gt; main)</text></g>
-<g class="pop" style="animation-delay:780ms"><rect x="47" y="115" width="10" height="10" rx="0" fill="#93eaff" opacity="1"/></g>
-<g class="fade" style="animation-delay:860ms"><text x="70" y="125" font-size="15" fill="#ff90c9" text-anchor="start" font-weight="500">focus</text></g>
-<g class="fade" style="animation-delay:940ms"><text x="137" y="125" font-size="16" fill="#ffffff" text-anchor="start" font-weight="500">I connect threat detection with human-approved response.</text></g>
-<g class="fade" style="animation-delay:1000ms"><text x="830" y="125" font-size="14" fill="#f1e6fa" text-anchor="end" font-weight="500">NexSentra</text></g>
-<g class="pop" style="animation-delay:1180ms"><rect x="47" y="151" width="10" height="10" rx="0" fill="#93eaff" opacity="1"/></g>
-<g class="fade" style="animation-delay:1280ms"><text x="70" y="161" font-size="15" fill="#ff90c9" text-anchor="start" font-weight="500">learn</text></g>
-<g class="fade" style="animation-delay:1340ms"><text x="137" y="161" font-size="16" fill="#ffffff" text-anchor="start" font-weight="500">I study secure system design and applied machine learning.</text></g>
-<g class="fade" style="animation-delay:1420ms"><text x="830" y="161" font-size="14" fill="#f1e6fa" text-anchor="end" font-weight="500">learning</text></g>
-<g class="pop" style="animation-delay:1600ms"><rect x="31" y="187" width="10" height="10" rx="0" fill="#ff58ae" opacity="1"/></g>
-<g class="fade" style="animation-delay:1700ms"><text x="70" y="197" font-size="15" fill="#ff90c9" text-anchor="start" font-weight="500">collab</text></g>
-<g class="fade" style="animation-delay:1760ms"><text x="137" y="197" font-size="16" fill="#ffffff" text-anchor="start" font-weight="500">I welcome code reviews and open-source collaborators.</text></g>
-<g class="fade" style="animation-delay:1820ms"><text x="830" y="197" font-size="14" fill="#f1e6fa" text-anchor="end" font-weight="500">open source</text></g>
-<g class="pop" style="animation-delay:2020ms"><rect x="31" y="223" width="10" height="10" rx="0" fill="#ff58ae" opacity="1"/></g>
-<g class="fade" style="animation-delay:2100ms"><text x="70" y="233" font-size="15" fill="#ff90c9" text-anchor="start" font-weight="500">active</text></g>
-<g class="fade" style="animation-delay:2200ms"><text x="137" y="233" font-size="16" fill="#ffffff" text-anchor="start" font-weight="500">69 contributions in the past year</text></g>
-<g class="fade" style="animation-delay:2260ms"><text x="830" y="233" font-size="14" fill="#f1e6fa" text-anchor="end" font-weight="500">GitHub</text></g>
-<g class="pop" style="animation-delay:2460ms"><rect x="31" y="259" width="10" height="10" rx="0" fill="#ff58ae" opacity="1"/></g>
-<g class="fade" style="animation-delay:2540ms"><text x="70" y="269" font-size="15" fill="#ff90c9" text-anchor="start" font-weight="500">init</text></g>
-<g class="fade" style="animation-delay:2620ms"><text x="137" y="269" font-size="16" fill="#ffffff" text-anchor="start" font-weight="500">I started with software security and networking.</text></g>
-<g class="fade" style="animation-delay:2680ms"><text x="830" y="269" font-size="14" fill="#f1e6fa" text-anchor="end" font-weight="500">since 2024</text></g>
+<g class="pop" style="animation-delay:0ms"><rect x="30" y="27" width="13" height="13" rx="0" fill="#fa465c" opacity="1"/></g>
+<g class="fade" style="animation-delay:80ms"><text x="52" y="40" font-size="17" fill="#edf2ff" text-anchor="start" font-weight="700">about</text></g>
+<g class="fade" style="animation-delay:200ms"><text x="116" y="40" font-size="14" fill="#cad5ef" text-anchor="start" font-weight="500">git log --graph</text></g>
+<g class="draw" style="animation-delay:360ms"><path d="M36 84 V264" fill="none" stroke="#f06fb0" stroke-width="2" stroke-dasharray="180" pathLength="180"/></g>
+<g class="draw" style="animation-delay:360ms"><path d="M36 84 L52 120 V156 L36 192" fill="none" stroke="#f06fb0" stroke-width="2" stroke-dasharray="180" pathLength="180"/></g>
+<g class="pop" style="animation-delay:360ms"><rect x="31" y="79" width="10" height="10" rx="0" fill="#f06fb0" opacity="1"/></g>
+<g class="fade" style="animation-delay:440ms"><text x="70" y="89" font-size="15" fill="#ff9bcb" text-anchor="start" font-weight="500">build</text></g>
+<g class="fade" style="animation-delay:520ms"><text x="263" y="89" font-size="16" fill="#edf2ff" text-anchor="start" font-weight="500">I build tools for security analysts.</text></g>
+<g class="fade" style="animation-delay:560ms"><text x="830" y="89" font-size="14" fill="#cad5ef" text-anchor="end" font-weight="500">AEGIS-SOC-X</text></g>
+<g class="fade" style="animation-delay:460ms"><text x="137" y="89" font-size="16" fill="#cad5ef" text-anchor="start" font-weight="500">(HEAD -&gt; main)</text></g>
+<g class="pop" style="animation-delay:780ms"><rect x="47" y="115" width="10" height="10" rx="0" fill="#91d9ff" opacity="1"/></g>
+<g class="fade" style="animation-delay:860ms"><text x="70" y="125" font-size="15" fill="#ff9bcb" text-anchor="start" font-weight="500">focus</text></g>
+<g class="fade" style="animation-delay:940ms"><text x="137" y="125" font-size="16" fill="#edf2ff" text-anchor="start" font-weight="500">I connect threat detection with human-approved response.</text></g>
+<g class="fade" style="animation-delay:1000ms"><text x="830" y="125" font-size="14" fill="#cad5ef" text-anchor="end" font-weight="500">NexSentra</text></g>
+<g class="pop" style="animation-delay:1180ms"><rect x="47" y="151" width="10" height="10" rx="0" fill="#91d9ff" opacity="1"/></g>
+<g class="fade" style="animation-delay:1280ms"><text x="70" y="161" font-size="15" fill="#ff9bcb" text-anchor="start" font-weight="500">learn</text></g>
+<g class="fade" style="animation-delay:1340ms"><text x="137" y="161" font-size="16" fill="#edf2ff" text-anchor="start" font-weight="500">I study secure system design and applied machine learning.</text></g>
+<g class="fade" style="animation-delay:1420ms"><text x="830" y="161" font-size="14" fill="#cad5ef" text-anchor="end" font-weight="500">learning</text></g>
+<g class="pop" style="animation-delay:1600ms"><rect x="31" y="187" width="10" height="10" rx="0" fill="#f06fb0" opacity="1"/></g>
+<g class="fade" style="animation-delay:1700ms"><text x="70" y="197" font-size="15" fill="#ff9bcb" text-anchor="start" font-weight="500">collab</text></g>
+<g class="fade" style="animation-delay:1760ms"><text x="137" y="197" font-size="16" fill="#edf2ff" text-anchor="start" font-weight="500">I welcome code reviews and open-source collaborators.</text></g>
+<g class="fade" style="animation-delay:1820ms"><text x="830" y="197" font-size="14" fill="#cad5ef" text-anchor="end" font-weight="500">open source</text></g>
+<g class="pop" style="animation-delay:2020ms"><rect x="31" y="223" width="10" height="10" rx="0" fill="#f06fb0" opacity="1"/></g>
+<g class="fade" style="animation-delay:2100ms"><text x="70" y="233" font-size="15" fill="#ff9bcb" text-anchor="start" font-weight="500">active</text></g>
+<g class="fade" style="animation-delay:2200ms"><text x="137" y="233" font-size="16" fill="#edf2ff" text-anchor="start" font-weight="500">69 contributions in the past year</text></g>
+<g class="fade" style="animation-delay:2260ms"><text x="830" y="233" font-size="14" fill="#cad5ef" text-anchor="end" font-weight="500">GitHub</text></g>
+<g class="pop" style="animation-delay:2460ms"><rect x="31" y="259" width="10" height="10" rx="0" fill="#f06fb0" opacity="1"/></g>
+<g class="fade" style="animation-delay:2540ms"><text x="70" y="269" font-size="15" fill="#ff9bcb" text-anchor="start" font-weight="500">init</text></g>
+<g class="fade" style="animation-delay:2620ms"><text x="137" y="269" font-size="16" fill="#edf2ff" text-anchor="start" font-weight="500">I started with software security and networking.</text></g>
+<g class="fade" style="animation-delay:2680ms"><text x="830" y="269" font-size="14" fill="#cad5ef" text-anchor="end" font-weight="500">since 2024</text></g>
 </svg>

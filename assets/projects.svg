@@ -1,12 +1,12 @@
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="860" height="62" viewBox="0 0 860 62" font-family="Segoe UI, Arial, sans-serif">
-<defs><linearGradient id="night" x2="1" y2=".35"><stop stop-color="#110510"/><stop offset=".34" stop-color="#08040d"/><stop offset=".72" stop-color="#100721"/><stop offset="1" stop-color="#150412"/></linearGradient></defs><rect x="0" y="0" width="860" height="62" rx="10" fill="url(#night)" opacity="1"/>
+<defs><linearGradient id="night" x2="1" y2=".35"><stop stop-color="#101937"/><stop offset=".34" stop-color="#070c1e"/><stop offset=".72" stop-color="#141332"/><stop offset="1" stop-color="#210f27"/></linearGradient></defs><rect x="0" y="0" width="860" height="62" rx="10" fill="url(#night)" opacity="1"/>
 <style>
 .pop{transform-box:fill-box;transform-origin:center;animation:pop 12s ease-out infinite backwards}
 @keyframes pop{0.00%{opacity:0;transform:scale(.2)}2.25%{opacity:1;transform:scale(1.18)}3.75%{opacity:1;transform:scale(1)}85.83%{opacity:1;transform:scale(1)}88.75%{opacity:0;transform:scale(.2)}100.00%{opacity:0;transform:scale(.2)}}
 .fade{transform-box:fill-box;transform-origin:center;animation:fade 12s ease-out infinite backwards}
 @keyframes fade{0.00%{opacity:0;transform:translateY(6px)}3.75%{opacity:1;transform:translateY(0)}85.83%{opacity:1;transform:translateY(0)}88.75%{opacity:0;transform:translateY(6px)}100.00%{opacity:0;transform:translateY(6px)}}
 @media(prefers-reduced-motion:reduce){g{animation:none!important}}</style>
-<g class="pop" style="animation-delay:0ms"><rect x="30" y="27" width="13" height="13" rx="0" fill="#ff3048" opacity="1"/></g>
-<g class="fade" style="animation-delay:80ms"><text x="52" y="40" font-size="17" fill="#ffffff" text-anchor="start" font-weight="700">projects</text></g>
-<g class="fade" style="animation-delay:200ms"><text x="146" y="40" font-size="14" fill="#f1e6fa" text-anchor="start" font-weight="500">gh repo list</text></g>
+<g class="pop" style="animation-delay:0ms"><rect x="30" y="27" width="13" height="13" rx="0" fill="#fa465c" opacity="1"/></g>
+<g class="fade" style="animation-delay:80ms"><text x="52" y="40" font-size="17" fill="#edf2ff" text-anchor="start" font-weight="700">projects</text></g>
+<g class="fade" style="animation-delay:200ms"><text x="146" y="40" font-size="14" fill="#cad5ef" text-anchor="start" font-weight="500">gh repo list</text></g>
 </svg>

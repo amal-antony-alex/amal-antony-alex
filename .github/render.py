@@ -14,8 +14,9 @@ from urllib.request import Request, urlopen
 
 USER = "amal-antony-alex"
 BG, PANEL, INK, SOFT, PINK, CYAN, PURPLE, RED = (
-    "#08040d", "#100817", "#ffffff", "#f1e6fa", "#ff58ae", "#93eaff", "#af72ff", "#ff3048"
+    "#070c1e", "#101832", "#edf2ff", "#cad5ef", "#f06fb0", "#91d9ff", "#ac8afa", "#fa465c"
 )
+BLUE = "#739bff"
 QUERY = """
 {user(login:"amal-antony-alex"){
   followers {totalCount}
@@ -50,7 +51,7 @@ def label(x, y, value, size=13, color=INK, anchor="start", bold=False):
     # Keep small labels legible when GitHub scales a panel below 860 px.
     size = {11: 13, 12: 14, 13: 15, 14: 16, 15: 16}.get(size, size)
     if color == PINK:
-        color = "#ff90c9"
+        color = "#ff9bcb"
     return (f'<text x="{x}" y="{y}" font-size="{size}" fill="{color}" '
             f'text-anchor="{anchor}" font-weight="{700 if bold else 500}">{escape(str(value))}</text>')
 
@@ -61,8 +62,8 @@ def dot(x, y, radius, color, opacity=1):
 
 def backdrop(width, height):
     return (f'<defs><linearGradient id="night" x2="1" y2=".35">'
-            '<stop stop-color="#110510"/><stop offset=".34" stop-color="#08040d"/>'
-            '<stop offset=".72" stop-color="#100721"/><stop offset="1" stop-color="#150412"/>'
+            '<stop stop-color="#101937"/><stop offset=".34" stop-color="#070c1e"/>'
+            '<stop offset=".72" stop-color="#141332"/><stop offset="1" stop-color="#210f27"/>'
             '</linearGradient></defs>' + box(0, 0, width, height, "url(#night)", 10))
 
 
@@ -119,8 +120,8 @@ def pulse(attribute, values, duration, delay=0):
 
 
 def frame(height):
-    return ('<defs><linearGradient id="edge"><stop stop-color="#ff3048"/>'
-            '<stop offset=".5" stop-color="#ff38aa"/><stop offset="1" stop-color="#af72ff"/>'
+    return ('<defs><linearGradient id="edge"><stop stop-color="#598aff"/>'
+            '<stop offset=".5" stop-color="#b56de2"/><stop offset="1" stop-color="#ef5686"/>'
             '<animateTransform attributeName="gradientTransform" type="rotate" from="0 .5 .5" '
             'to="360 .5 .5" dur="8s" repeatCount="indefinite"/></linearGradient></defs>'
             f'<rect x="1" y="1" width="858" height="{height-2}" rx="10" fill="none" '
@@ -157,30 +158,38 @@ if parts:
         parts.append(("Other", remainder))
     elif remainder < 0:
         parts[0] = (parts[0][0], parts[0][1] + remainder)
-colors = [PINK, PURPLE, CYAN, RED, SOFT]
+colors = [BLUE, PINK, CYAN, RED, PURPLE]
 
 # A tilted spiral with fixed label positions so long repository names stay clear.
 rng = random.Random(27)
 art = ["""<defs>
 <clipPath id="portrait"><circle cx="563" cy="189" r="32"/></clipPath>
 <filter id="clouds" x="-15%" y="-25%" width="130%" height="150%" color-interpolation-filters="sRGB">
-  <feTurbulence type="fractalNoise" baseFrequency=".014 .024" numOctaves="4" seed="9" result="noise"/>
-  <feDisplacementMap in="SourceGraphic" in2="noise" scale="96" xChannelSelector="R" yChannelSelector="G"/>
+  <feTurbulence type="fractalNoise" baseFrequency=".024 .042" numOctaves="4" seed="9" result="noise"/>
+  <feGaussianBlur in="SourceGraphic" stdDeviation="4.5" result="mist"/>
+  <feDisplacementMap in="mist" in2="noise" scale="52" xChannelSelector="R" yChannelSelector="G"/>
 </filter></defs>"""]
-# Cross two ribbons of red and violet light behind the spiral and its labels.
-for key, tint in [("red", "#ff002e"), ("rose", "#ff008c"), ("violet", "#7415fb"), ("ice", CYAN)]:
+# Layer a tilted blue disc and warmer inner clouds behind the repository markers.
+for key, tint in [("blue", "#235fff"), ("rose", "#f52f89"), ("violet", "#7e45ed"), ("ice", CYAN)]:
     art.append(f'<defs><radialGradient id="{key}"><stop stop-color="{tint}"/>'
                f'<stop offset="1" stop-color="{tint}" stop-opacity="0"/></radialGradient></defs>')
-art.append('<g filter="url(#clouds)" opacity=".83">')
-for key, x, y, rx, ry, angle, opacity in [
-    ("violet", 556, 185, 202, 165, 0, .56),
-    ("red", 414, 132, 166, 70, 23, .58), ("red", 700, 251, 163, 68, 24, .65),
-    ("rose", 570, 188, 307, 38, 23, .95), ("rose", 565, 191, 296, 33, -28, .86),
-    ("violet", 574, 203, 226, 50, 61, .63), ("ice", 564, 190, 119, 36, 22, .9),
-]:
-    art.append(f'<ellipse cx="{x}" cy="{y}" rx="{rx}" ry="{ry}" transform="rotate({angle} {x} {y})" '
-               f'opacity="{opacity}" fill="url(#{key})"/>')
-art.append('</g><ellipse cx="563" cy="189" rx="87" ry="74" fill="url(#ice)" opacity=".65"/>')
+art.append('<g transform="translate(563 189) rotate(-17)">')
+art.append('<ellipse rx="308" ry="138" fill="url(#blue)" opacity=".56"/>')
+art.append('<g filter="url(#clouds)">')
+for key, rx, ry, opacity in [("blue", 295, 115, .72), ("violet", 220, 90, .85),
+                             ("rose", 153, 54, .78), ("ice", 103, 43, .8)]:
+    art.append(f'<ellipse rx="{rx}" ry="{ry}" opacity="{opacity}" fill="url(#{key})"/>')
+for radius, tint, width in [(256, "#347aff", 14), (219, BLUE, 5), (190, PURPLE, 12),
+                            (150, PINK, 6), (95, "#ffadcf", 9)]:
+    art.append(f'<ellipse rx="{radius}" ry="{radius*.36}" stroke="{tint}" '
+               f'stroke-width="{width}" opacity=".44" fill="none"/>')
+art.append('</g>')
+for i in range(490):
+    angle = rng.uniform(0, math.tau)
+    radius = rng.choice([100, 160, 205, 248]) + rng.gauss(0, 16)
+    art.append(dot(radius*math.cos(angle), .37*radius*math.sin(angle),
+                   rng.choice([.4, .6, .9]), rng.choice([INK, CYAN, PURPLE]), .65))
+art.append('<ellipse rx="109" ry="46" fill="url(#ice)" opacity=".65"/></g>')
 twinkles = [(3.2, 1.6), (2.7, 1.8), (4.2, .4), (2.8, 2.5), (2.7, 1.6), (4.8, 1.7),
             (4.6, 1.1), (2.9, 2.9), (4.1, 2.3), (2.7, 2.6), (3.3, .2), (3.4, 2.3), (3.4, .3)]
 for i in range(165):
@@ -188,16 +197,17 @@ for i in range(165):
     if i < len(twinkles):
         star = star[:-2] + ">" + pulse("opacity", ".15;.9;.15", *twinkles[i]) + "</circle>"
     art.append(star)
-art.append('<g><animateTransform attributeName="transform" type="rotate" from="0 563 189" '
-           'to="360 563 189" dur="240s" repeatCount="indefinite"/>')
-for arm in range(3):
-    for i in range(270):
-        r = i * .93
-        a = arm * math.tau / 3 + r / 53 + rng.gauss(0, .09)
-        x = 563 + r * math.cos(a)
-        y = 189 + .54 * r * math.sin(a) - .19 * (x - 563)
-        art.append(dot(x, y, rng.choice([.6, .8, 1.2]), colors[arm], .5))
-art.append("</g>")
+# Rotate within the disc so the outer stars stay inside the panel.
+art.append('<g transform="translate(563 189) rotate(-17) scale(1 .39)"><g>'
+           '<animateTransform attributeName="transform" type="rotate" from="0" '
+           'to="360" dur="240s" repeatCount="indefinite"/>')
+for arm in range(4):
+    for i in range(360):
+        r = 28 + i * .67 + rng.gauss(0, 6)
+        a = arm * math.tau / 4 + r / 47 + rng.gauss(0, .12)
+        tint = rng.choice([INK, CYAN, BLUE] if r > 180 else [INK, PURPLE, PINK])
+        art.append(dot(r*math.cos(a), r*math.sin(a), rng.choice([.7, 1, 1.5]), tint, .69))
+art.append("</g></g>")
 avatar = base64.b64encode(Path(sys.argv[2]).read_bytes()).decode() if len(sys.argv) > 2 else None
 if not avatar:
     with urlopen(f"https://avatars.githubusercontent.com/u/184850889?s=128", timeout=30) as image:
@@ -244,8 +254,8 @@ art = ["""<style>
 .b{animation:driftB 11s ease-in-out 1.1s infinite}
 .c{animation:driftC 13s ease-in-out .6s infinite}
 @media(prefers-reduced-motion:reduce){.orb{animation:none}}
-</style><defs><radialGradient id="aura"><stop stop-color="#ff58ae" stop-opacity=".24"/>
-<stop offset="1" stop-color="#ff58ae" stop-opacity="0"/></radialGradient></defs>"""]
+</style><defs><radialGradient id="aura"><stop stop-color="#567eff" stop-opacity=".24"/>
+<stop offset="1" stop-color="#567eff" stop-opacity="0"/></radialGradient></defs>"""]
 for kind, cx, cy in [("", 45, 65), ("b", 710, 60), ("c", 420, 280), ("b", 190, 435)]:
     art.append(f'<circle class="orb {kind}" cx="{cx}" cy="{cy}" r="155" fill="url(#aura)"/>')
 art += [label(30, 40, "PROJECTS.LIST", 16, bold=True), label(180, 40, "./projects.sh --all", 12, SOFT),
@@ -255,10 +265,10 @@ for i, repo in enumerate(repos[:4]):
     a, b, tag, other = details.get(name, ("Public GitHub repository", "", "GitHub", "public"))
     x, y = 24 + i % 2 * 412, 64 + i // 2 * 186
     delay = .25 + .15*i
-    cursor = '<tspan fill="#ff58ae"> _' + pulse("opacity", "1;0;1", 1.2, round(delay+.4, 2)) + "</tspan>"
+    cursor = '<tspan fill="#f06fb0"> _' + pulse("opacity", "1;0;1", 1.2, round(delay+.4, 2)) + "</tspan>"
     art += [f'<g><animate attributeName="opacity" from="0" to="1" begin="{delay:.2f}s" '
             'dur=".5s" fill="freeze"/><set attributeName="opacity" to="0" begin="0s" '
-            f'dur="{delay:.2f}s"/>', box(x, y, 400, 172, PANEL, 8), box(x, y, 400, 29, "#290e24", 6),
+            f'dur="{delay:.2f}s"/>', box(x, y, 400, 172, PANEL, 8), box(x, y, 400, 29, "#1a2448", 6),
             label(x+16, y+19, "• " + name, 12, SOFT),
             label(x+18, y+58, name, 16, bold=True).replace("</text>", cursor + "</text>"),
             label(x+18, y+79, a), label(x+18, y+96, b),
@@ -286,7 +296,7 @@ for i, repo in enumerate(repos[:4]):
                 label(x+348, y+140, max(edges, key=lambda e: e["size"])["node"]["name"], 11, SOFT, "middle")]
     if repo["pushedAt"][:10] == days[-1][0].isoformat():
         art.append(dot(x+382, y+15, 4, CYAN)[:-2] + ">" + pulse("opacity", "1;.25;1", 1.8) + "</circle>")
-    art.append(f'<rect x="{x}" y="{y}" width="400" height="172" rx="8" fill="none" stroke="{PINK}" '
+    art.append(f'<rect x="{x}" y="{y}" width="400" height="172" rx="8" fill="none" stroke="{BLUE if i in (0, 3) else PURPLE}" '
                'stroke-opacity=".45">' + pulse("stroke-opacity", ".45;.85;.45", 4.5, round(.25+.85*i, 2))
                + '</rect></g>')
 save("brightest", 452, art + [frame(452)])
@@ -320,7 +330,7 @@ for i, (name, n) in enumerate(zip(["commits", "PRs", "issues", "stars", "repos"]
     x = 59 + 94*i
     height = round(12*math.log1p(n)/math.log1p(max(metrics + [1])))
     for j in range(height):
-        cells = [box(x-30+k*10, 211-j*10.5, 8, 8, PINK if j == height-1 else (PURPLE, PINK, RED)[i%3], 1, round(.55+j*.04, 2))
+        cells = [box(x-30+k*10, 211-j*10.5, 8, 8, CYAN if j == height-1 else (BLUE, PURPLE, RED, PINK, PURPLE)[i], 1, round(.55+j*.04, 2))
                  for k in range(6)]
         art.append(motion("drop", round(12.5+15*i+4*j+.001), *cells))
     art += [motion("fade", round(23+15*i+4*height), label(x, 208-height*10.5, n, 16, INK, "middle", True)),
@@ -344,7 +354,7 @@ for day, n in days:
     x = 64 + week * 11.5
     if day.day == 1:
         art.append(motion("fade", 8, label(x, 86, day.strftime("%b"), 11, SOFT)))
-    shade = CYAN if day in best else [PANEL, "#662375", "#ae2589", "#f31f61", "#ff89ce"][min(n, 4)]
+    shade = CYAN if day in best else ["#192545", "#344e98", "#7653c7", "#da4285", "#ff89ce"][min(n, 4)]
     cell = box(x, 96+row*11.5, 9, 9, shade, 1)
     if n:
         cell = motion("pop", round(15+week*2.1+row+.001), cell)
@@ -374,7 +384,7 @@ for name in ["AEGIS-SOC-X", "NexSentra", "AI-Resume-Analyzer", "Password-Manager
         motion("pop", 5, box(24, 26, 15, 17, PINK, 2), box(28, 28, 9, 10, BG)),
         motion("fade", 10, label(50, 40, name, 17, bold=True)),
         motion("fade", 15, box(x, 23, 61, 23, PANEL, 11), label(x+30, 39, "Public", 12, SOFT, "middle")),
-        *(motion("beat", 12*j, box(352+j*12, 30, 9.5, 9.5, RED if j%2 else PINK, 2)) for j in range(4)),
+        *(motion("beat", 12*j, box(352+j*12, 30, 9.5, 9.5, (BLUE, PURPLE, PINK, RED)[j], 2)) for j in range(4)),
         motion("fade", 23, label(24, 74, a, 15)), motion("fade", 29, label(24, 95, b, 15)),
         motion("pop", 38, dot(30, 131, 6, CYAN)), motion("fade", 40, label(42, 136, lang)),
         motion("fade", 45, label(107, 136, f"★ {counts[name]}", 13, SOFT)),
