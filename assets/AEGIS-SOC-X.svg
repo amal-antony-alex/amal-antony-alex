@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="424" height="162" viewBox="0 0 424 162" font-family="Segoe UI, Arial, sans-serif">
+<defs><linearGradient id="night" x2="1" y2=".35"><stop stop-color="#110510"/><stop offset=".34" stop-color="#08040d"/><stop offset=".72" stop-color="#100721"/><stop offset="1" stop-color="#150412"/></linearGradient></defs><rect x="0" y="0" width="424" height="162" rx="10" fill="url(#night)" opacity="1"/>
+<style>
+.pop{transform-box:fill-box;transform-origin:center;animation:pop 11s ease-out infinite backwards}
+@keyframes pop{0.00%{opacity:0;transform:scale(.2)}2.45%{opacity:1;transform:scale(1.18)}4.09%{opacity:1;transform:scale(1)}84.55%{opacity:1;transform:scale(1)}87.73%{opacity:0;transform:scale(.2)}100.00%{opacity:0;transform:scale(.2)}}
+.fade{transform-box:fill-box;transform-origin:center;animation:fade 11s ease-out infinite backwards}
+@keyframes fade{0.00%{opacity:0;transform:translateY(6px)}4.09%{opacity:1;transform:translateY(0)}84.55%{opacity:1;transform:translateY(0)}87.73%{opacity:0;transform:translateY(6px)}100.00%{opacity:0;transform:translateY(6px)}}
+.beat{transform-box:fill-box;transform-origin:center;animation:beat 11s ease-out infinite backwards}
+@keyframes beat{0.00%{opacity:1}9.09%{opacity:.25}18.18%{opacity:1}27.27%{opacity:.25}36.36%{opacity:1}45.45%{opacity:.25}54.55%{opacity:1}63.64%{opacity:.25}72.73%{opacity:1}81.82%{opacity:.25}90.91%{opacity:1}100.00%{opacity:.25}}
+@media(prefers-reduced-motion:reduce){g{animation:none!important}}</style>
+<g class="pop" style="animation-delay:100ms"><rect x="24" y="26" width="15" height="17" rx="2" fill="#ff58ae" opacity="1"/><rect x="28" y="28" width="9" height="10" rx="0" fill="#08040d" opacity="1"/></g>
+<g class="fade" style="animation-delay:200ms"><text x="50" y="40" font-size="17" fill="#ffffff" text-anchor="start" font-weight="700">AEGIS-SOC-X</text></g>
+<g class="fade" style="animation-delay:300ms"><rect x="181" y="23" width="61" height="23" rx="11" fill="#100817" opacity="1"/><text x="211" y="39" font-size="14" fill="#f1e6fa" text-anchor="middle" font-weight="500">Public</text></g>
+<g class="beat" style="animation-delay:0ms"><rect x="352" y="30" width="9.5" height="9.5" rx="2" fill="#ff58ae" opacity="1"/></g>
+<g class="beat" style="animation-delay:240ms"><rect x="364" y="30" width="9.5" height="9.5" rx="2" fill="#ff3048" opacity="1"/></g>
+<g class="beat" style="animation-delay:480ms"><rect x="376" y="30" width="9.5" height="9.5" rx="2" fill="#ff58ae" opacity="1"/></g>
+<g class="beat" style="animation-delay:720ms"><rect x="388" y="30" width="9.5" height="9.5" rx="2" fill="#ff3048" opacity="1"/></g>
+<g class="fade" style="animation-delay:460ms"><text x="24" y="74" font-size="16" fill="#ffffff" text-anchor="start" font-weight="500">Investigates Wazuh alerts with Qwen</text></g>
+<g class="fade" style="animation-delay:580ms"><text x="24" y="95" font-size="16" fill="#ffffff" text-anchor="start" font-weight="500">and asks for approval before acting.</text></g>
+<g class="pop" style="animation-delay:760ms"><circle cx="30.0" cy="131.0" r="6" fill="#93eaff" opacity="1"/></g>
+<g class="fade" style="animation-delay:800ms"><text x="42" y="136" font-size="15" fill="#ffffff" text-anchor="start" font-weight="500">Python</text></g>
+<g class="fade" style="animation-delay:900ms"><text x="107" y="136" font-size="15" fill="#f1e6fa" text-anchor="start" font-weight="500">★ 1</text></g>
+<g class="fade" style="animation-delay:1000ms"><text x="158" y="136" font-size="15" fill="#ff90c9" text-anchor="start" font-weight="500">#Wazuh</text></g>
+<g class="fade" style="animation-delay:1100ms"><text x="222" y="136" font-size="15" fill="#ff90c9" text-anchor="start" font-weight="500">#RAG</text></g>
+</svg>
