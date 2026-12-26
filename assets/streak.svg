@@ -393,11 +393,12 @@
 <rect x="662.0" y="119.0" width="9" height="9" rx="1" fill="#192545" opacity="1"/>
 <rect x="662.0" y="130.5" width="9" height="9" rx="1" fill="#192545" opacity="1"/>
 <rect x="662.0" y="142.0" width="9" height="9" rx="1" fill="#192545" opacity="1"/>
-<g class="pop" style="animation-delay:2580ms"><rect x="662.0" y="153.5" width="9" height="9" rx="1" fill="#7653c7" opacity="1"/></g>
+<g class="pop" style="animation-delay:2580ms"><rect x="662.0" y="153.5" width="9" height="9" rx="1" fill="#ff89ce" opacity="1"/></g>
+<rect x="662.0" y="165.0" width="9" height="9" rx="1" fill="#192545" opacity="1"/>
 <g class="fade" style="animation-delay:160ms"><text x="56" y="116" font-size="13" fill="#cad5ef" text-anchor="end" font-weight="500">Mon</text></g>
 <g class="fade" style="animation-delay:160ms"><text x="56" y="139" font-size="13" fill="#cad5ef" text-anchor="end" font-weight="500">Wed</text></g>
 <g class="fade" style="animation-delay:160ms"><text x="56" y="162" font-size="13" fill="#cad5ef" text-anchor="end" font-weight="500">Fri</text></g>
-<g class="fade" style="animation-delay:1400ms"><text x="704" y="37" font-size="22" fill="#edf2ff" text-anchor="start" font-weight="700">69</text></g>
+<g class="fade" style="animation-delay:1400ms"><text x="704" y="37" font-size="22" fill="#edf2ff" text-anchor="start" font-weight="700">73</text></g>
 <g class="fade" style="animation-delay:1500ms"><text x="704" y="57" font-size="14" fill="#cad5ef" text-anchor="start" font-weight="500">in the last year</text></g>
 <g class="fade" style="animation-delay:1800ms"><text x="704" y="94" font-size="20" fill="#edf2ff" text-anchor="start" font-weight="700">1 day</text></g>
 <g class="fade" style="animation-delay:1900ms"><text x="704" y="114" font-size="14" fill="#cad5ef" text-anchor="start" font-weight="500">current streak</text></g>

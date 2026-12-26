@@ -19,7 +19,7 @@
 <g class="fade" style="animation-delay:580ms"><text x="24" y="95" font-size="16" fill="#edf2ff" text-anchor="start" font-weight="500">and asks for approval before acting.</text></g>
 <g class="pop" style="animation-delay:760ms"><circle cx="30.0" cy="131.0" r="6" fill="#91d9ff" opacity="1"/></g>
 <g class="fade" style="animation-delay:800ms"><text x="42" y="136" font-size="15" fill="#edf2ff" text-anchor="start" font-weight="500">Python</text></g>
-<g class="fade" style="animation-delay:900ms"><text x="107" y="136" font-size="15" fill="#cad5ef" text-anchor="start" font-weight="500">★ 1</text></g>
+<g class="fade" style="animation-delay:900ms"><text x="107" y="136" font-size="15" fill="#cad5ef" text-anchor="start" font-weight="500">★ 2</text></g>
 <g class="fade" style="animation-delay:1000ms"><text x="158" y="136" font-size="15" fill="#ff9bcb" text-anchor="start" font-weight="500">#Wazuh</text></g>
 <g class="fade" style="animation-delay:1100ms"><text x="222" y="136" font-size="15" fill="#ff9bcb" text-anchor="start" font-weight="500">#RAG</text></g>
 </svg>

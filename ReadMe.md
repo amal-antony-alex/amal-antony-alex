@@ -5,7 +5,7 @@
   <img src="assets/galaxy.svg" width="100%" alt="Repository galaxy for @amal-antony-alex. Larger stars represent repositories with more GitHub stars.">
 </p>
 
-<p align="center"><!-- metrics --><b>6</b> public repositories, <b>9</b> stars, <b>69</b> contributions in the last year, a longest streak of <b>3</b> days and <b>6</b> followers.<!-- /metrics --></p>
+<p align="center"><!-- metrics --><b>8</b> public repositories, <b>13</b> stars, <b>73</b> contributions in the last year, a longest streak of <b>3</b> days and <b>6</b> followers.<!-- /metrics --></p>
 
 ## Brightest stars
 
