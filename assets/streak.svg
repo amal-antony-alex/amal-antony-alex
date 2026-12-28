@@ -389,6 +389,7 @@
 <g class="pop" style="animation-delay:2540ms"><rect x="650.5" y="153.5" width="9" height="9" rx="1" fill="#ff89ce" opacity="1"/></g>
 <rect x="650.5" y="165.0" width="9" height="9" rx="1" fill="#192545" opacity="1"/>
 <rect x="662.0" y="96.0" width="9" height="9" rx="1" fill="#192545" opacity="1"/>
+<rect x="662.0" y="107.5" width="9" height="9" rx="1" fill="#192545" opacity="1"/>
 <g class="fade" style="animation-delay:160ms"><text x="56" y="116" font-size="13" fill="#cad5ef" text-anchor="end" font-weight="500">Mon</text></g>
 <g class="fade" style="animation-delay:160ms"><text x="56" y="139" font-size="13" fill="#cad5ef" text-anchor="end" font-weight="500">Wed</text></g>
 <g class="fade" style="animation-delay:160ms"><text x="56" y="162" font-size="13" fill="#cad5ef" text-anchor="end" font-weight="500">Fri</text></g>
