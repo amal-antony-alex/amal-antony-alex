@@ -390,14 +390,16 @@
 <rect x="650.5" y="165.0" width="9" height="9" rx="1" fill="#192545" opacity="1"/>
 <rect x="662.0" y="96.0" width="9" height="9" rx="1" fill="#192545" opacity="1"/>
 <rect x="662.0" y="107.5" width="9" height="9" rx="1" fill="#192545" opacity="1"/>
-<rect x="662.0" y="119.0" width="9" height="9" rx="1" fill="#192545" opacity="1"/>
+<g class="pop" style="animation-delay:2520ms"><rect x="662.0" y="119.0" width="9" height="9" rx="1" fill="#344e98" opacity="1"/></g>
+<rect x="662.0" y="130.5" width="9" height="9" rx="1" fill="#192545" opacity="1"/>
 <g class="fade" style="animation-delay:160ms"><text x="56" y="116" font-size="13" fill="#cad5ef" text-anchor="end" font-weight="500">Mon</text></g>
 <g class="fade" style="animation-delay:160ms"><text x="56" y="139" font-size="13" fill="#cad5ef" text-anchor="end" font-weight="500">Wed</text></g>
 <g class="fade" style="animation-delay:160ms"><text x="56" y="162" font-size="13" fill="#cad5ef" text-anchor="end" font-weight="500">Fri</text></g>
-<g class="fade" style="animation-delay:1400ms"><text x="704" y="37" font-size="22" fill="#edf2ff" text-anchor="start" font-weight="700">73</text></g>
+<g class="fade" style="animation-delay:1400ms"><text x="704" y="37" font-size="22" fill="#edf2ff" text-anchor="start" font-weight="700">74</text></g>
 <g class="fade" style="animation-delay:1500ms"><text x="704" y="57" font-size="14" fill="#cad5ef" text-anchor="start" font-weight="500">in the last year</text></g>
-<g class="fade" style="animation-delay:1800ms"><text x="704" y="94" font-size="20" fill="#edf2ff" text-anchor="start" font-weight="700">0 days</text></g>
+<g class="fade" style="animation-delay:1800ms"><text x="704" y="94" font-size="20" fill="#edf2ff" text-anchor="start" font-weight="700">1 day</text></g>
 <g class="fade" style="animation-delay:1900ms"><text x="704" y="114" font-size="14" fill="#cad5ef" text-anchor="start" font-weight="500">current streak</text></g>
+<g class="fade" style="animation-delay:1940ms"><text x="704" y="132" font-size="13" fill="#cad5ef" text-anchor="start" font-weight="500">Dec 29 – Dec 29</text></g>
 <g class="fade" style="animation-delay:2200ms"><text x="704" y="160" font-size="20" fill="#91d9ff" text-anchor="start" font-weight="700">3 days</text></g>
 <g class="fade" style="animation-delay:2300ms"><text x="704" y="180" font-size="14" fill="#cad5ef" text-anchor="start" font-weight="500">longest streak</text></g>
 <g class="fade" style="animation-delay:2360ms"><text x="704" y="198" font-size="13" fill="#cad5ef" text-anchor="start" font-weight="500">Sep 29 – Oct 01</text></g>
